@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+header{
+    background-color:rgb(188, 143, 143);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+div {
+    background-color: #34495e;
+    text-align: center;
+    padding: 10px 0;
+}
+
+div a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+div a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 20px;
+}
+
+table {
+    width: 95%; /* slightly smaller than full width */
+    border-collapse: collapse;
+    background: white;
+    margin: 20px auto; /* center the table & add vertical spacing */
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+thead th {
+    background-color:blueviolet;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* zebra stripe effect */
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
